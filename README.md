@@ -87,7 +87,7 @@ Models evaluated on the held-out **2023 test year** using:
 
 ### 1. Clone the repo
 ```bash
-git clone https://github.com/YOUR_USERNAME/renewable-energy-forecasting.git
+git clone https://github.com/t-ahmed219/renewable-energy-forecasting.git
 cd renewable-energy-forecasting
 ```
 
