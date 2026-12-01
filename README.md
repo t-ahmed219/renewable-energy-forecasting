@@ -1,6 +1,5 @@
 # UK Renewable Energy Forecasting
-> Forecasting solar and wind energy output for London using SARIMA and Prophet — built as part of a Data Science internship application to Shell.
-
+> Forecasting solar and wind energy output for London using SARIMA and Prophet 
 ---
 
 ## Overview
@@ -96,7 +95,7 @@ cd renewable-energy-forecasting
 pip install -r requirements.txt
 ```
 
-### 3. Get a free Renewables Ninja API token
+### 3. Get a Renewables Ninja API token
 Sign up at [renewables.ninja](https://www.renewables.ninja/) → Profile → API access  
 Paste your token into cell 3 of `phase1_data_collection.ipynb`
 
@@ -141,12 +140,6 @@ streamlit
 - ACF/PACF analysis for parameter selection
 - Interactive dashboard development with Streamlit
 - End-to-end project structure and documentation
-
----
-
-## Relevance to Shell
-
-Shell's Digital Innovation team works on renewable energy forecasting, predictive asset maintenance, and EV charging optimisation. This project directly mirrors the renewable energy forecasting challenge — building production-ready forecasting pipelines for variable energy sources that inform grid planning and energy trading decisions.
 
 ---
 
